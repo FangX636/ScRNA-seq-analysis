@@ -132,16 +132,16 @@ scobj <- RenameIdents(
   "19" = "Fibroblast",
   "18" = "Epithelial cell",
   "21" = "Epithelial cell",
-  "10" = "Myeloid cell",
+  "10" = "Interstitial macrophage",
   "4" = "Monocyte",
   "12" = "Dendritic cell",
   "26" = "Fibroblast",
-  "1" = "Macrophage",
-  "17" = "Macrophage",
+  "1" = "Alveolar macrophage",
+  "17" = "Alveolar macrophage",
   "20" = "NKT cell",
   "25" = "pDC",
-  "24" = "Granulocyte",
-  "11" = "Macrophage"
+  "24" = "Neutrophil",
+  "11" = "Alveolar macrophage"
 )
 
 
